@@ -1198,6 +1198,4 @@ with details_tab:
 
 st.divider()
 st.caption(
-    "Zippto Night Owl | India AI Open – Round 2 | "
-    "Source: supplied project datasets and cost assumptions."
 )
